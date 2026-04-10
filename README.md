@@ -62,7 +62,7 @@ nanogpt/
 ├── config.yaml             # Configuration file
 ├── train.py                # Training entry point
 ├── generate.py             # Inference entry point
-├── tokenize.py             # Tokenization utility
+├── prepare_data.py         # Data preparation utility
 └── README.md               # This file
 ```
 

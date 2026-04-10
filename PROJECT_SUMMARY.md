@@ -57,7 +57,7 @@ A **complete, production-ready implementation** of a decoder-only transformer (G
 | `train.py` | Start training |
 | `generate.py` | Interactive/batch text generation |
 | `test.py` | Verify setup |
-| `tokenize.py` | Tokenize custom datasets |
+| `prepare_data.py` | Tokenize custom datasets |
 
 ### Documentation
 
@@ -94,7 +94,7 @@ nanogpt/
 ├── train.py                      ← Training entry point
 ├── generate.py                   ← Inference entry point
 ├── test.py                       ← Verification tests
-├── tokenize.py                   ← Data prep utility
+├── prepare_data.py               ← Data prep utility
 ├── config.yaml                   ← Hyperparameters
 ├── requirements.txt              ← Dependencies
 ├── Makefile                      ← Shortcuts
@@ -279,7 +279,7 @@ upon the stage of this most wondrous world."
 - `train.py` - 10 lines - Training entry point
 - `generate.py` - 10 lines - Inference entry point
 - `test.py` - 250 lines - Verification suite
-- `tokenize.py` - 30 lines - Data preparation
+- `prepare_data.py` - 30 lines - Data preparation
 
 ### Documentation
 - `QUICKSTART.md` - Quick 3-step setup (THIS IS FOR YOU!)

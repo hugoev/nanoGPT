@@ -79,7 +79,7 @@ merely players; they have their exits and their entrances..."
 ├── 📄 train.py              ← Training (just run it!)
 ├── 📄 generate.py           ← Text generation  
 ├── 📄 test.py               ← Verify setup
-├── 📄 tokenize.py           ← Data preparation
+├── 📄 prepare_data.py        ← Data preparation
 ├── 📂 src/                  ← Core implementation
 │   ├── model.py             ← Transformer architecture
 │   ├── tokenizer.py         ← GPT-2 tokenization

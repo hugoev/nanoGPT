@@ -1,0 +1,37 @@
+# Nano-GPT Configuration for M1 Pro
+
+# Model Architecture
+model:
+  n_layers: 6
+  n_heads: 6
+  embedding_dim: 384
+  context_window: 256
+  vocab_size: 50257  # GPT-2 vocab size
+  n_parameters: 10_000_000  # Target ~10M
+
+# Training
+training:
+  batch_size: 32  # Adjusted for M1 16GB RAM
+  learning_rate: 6e-4
+  max_epochs: 10
+  eval_interval: 500
+  eval_iters: 200
+  weight_decay: 1e-1
+  warmup_steps: 1000
+  
+# Hardware
+hardware:
+  device: mps  # Metal Performance Shaders for M1
+  dtype: float32  # Use float32 for MPS stability
+  
+# Data
+data:
+  dataset: tinyshakespeare  # or tinystories
+  data_dir: ./data
+  split_ratio: 0.9  # 90% train, 10% val
+  
+# Logging
+logging:
+  use_wandb: false  # Set to true if you want W&B logging
+  log_interval: 100
+  checkpoint_dir: ./checkpoints
